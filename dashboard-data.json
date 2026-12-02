@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-01T11:28:01+00:00",
+  "generatedAt": "2026-12-02T11:55:38+00:00",
   "metrics": {
     "us10y": {
-      "value": 4.94,
-      "asOf": "2026-11-27",
+      "value": 4.93,
+      "asOf": "2026-11-30",
       "source": "FRED DGS10",
-      "retrievedAt": "2026-12-01T11:28:01+00:00"
+      "retrievedAt": "2026-12-02T11:55:38+00:00"
     },
     "m2YoY": {
       "value": 3.22,
       "asOf": "2026-10-01",
       "source": "FRED M2SL + ECB M2 in USD",
-      "retrievedAt": "2026-12-01T11:28:01+00:00"
+      "retrievedAt": "2026-12-02T11:55:38+00:00"
     },
     "btcEtf5d": {
       "value": -0.166,
@@ -29,7 +29,7 @@
       "value": 68358,
       "asOf": "2026-11-29",
       "source": "Binance.US weekly closes (server)",
-      "retrievedAt": "2026-12-01T11:28:01+00:00"
+      "retrievedAt": "2026-12-02T11:55:38+00:00"
     }
   },
   "errors": {
